@@ -1,0 +1,8 @@
+/*
+No:1683
+Problem:Invalid Tweets
+Language:SQL
+*/
+select tweet_id
+from tweets
+where length(content)>15;
