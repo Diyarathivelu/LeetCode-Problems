@@ -1,0 +1,7 @@
+
+/*
+No:1757
+Problem:Recyclable and Low Fat Products
+Language used:SQL
+*/
+select product_id from products where low_fats='Y'and recyclable='Y';
