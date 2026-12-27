@@ -1,0 +1,8 @@
+/*
+No:1378
+Problem:Replace Employee ID with the Unique Identifier
+*/
+
+select eu.unique_id,e.name
+from employees e left join employeeuni eu
+on e.id=eu.id;
