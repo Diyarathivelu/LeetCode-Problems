@@ -1,0 +1,13 @@
+/*
+No:197
+Problem:Rising Temperature
+Language:SQL
+*/
+with lead_data_temperature as(
+    select lag(recorddate)over(order by recorddate asc) as prev_record_date,lag(temperature)over(order by recorddate asc) as prev_temperature,recorddate,id,temperature
+    from weather
+
+)
+select id
+from lead_data_temperature
+where temperature>prev_temperature and recorddate-prev_record_date=1;
