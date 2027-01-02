@@ -1,0 +1,8 @@
+/
+*
+NO:1527
+Problem:Patients with a Condition
+Language:SQL
+*
+/
+select * from patients where conditions like '% DIAB1%'or conditions like 'DIAB1%';
